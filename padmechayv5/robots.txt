@@ -1,0 +1,14 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Disallow: /app/
+Disallow: /config/
+Disallow: /cta/
+Disallow: /database/
+Disallow: /resources/
+Disallow: /routes/
+Disallow: /vendor/
+Disallow: /.env
+Disallow: /.htaccess
+Sitemap: https://padmechay.vn/sitemap.xml
