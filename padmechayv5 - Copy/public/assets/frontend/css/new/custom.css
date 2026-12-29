@@ -1,0 +1,455 @@
+body,
+html,
+body *,
+html * {
+    font-family: 'Candara' !important;
+}
+
+/* All Module Section */
+.banner-slideshow,
+.reservation,
+.statistic,
+.product,
+.intro_editor,
+.banner-category,
+.banner-slideshow,
+.reservation,
+.reservation,
+.reservation {
+    margin-bottom: 100px;
+}
+
+
+
+
+/* Module Section intro_editor-section */
+.intro_editor .intro_editor-content h1,
+.intro_editor .intro_editor-content h2,
+.intro_editor .intro_editor-content h3,
+.intro_editor .intro_editor-content h4,
+.intro_editor .intro_editor-content h5,
+.intro_editor .intro_editor-content h6 {
+    font-family: 'Candara' !important;
+    font-weight: 700 !important;
+    line-height: 36px !important;
+    padding: 0px !important;
+    margin-top: 30px !important;
+}
+
+.intro_editor .intro_editor-content p {
+    font-family: 'Candara' !important;
+    font-weight: 400 !important;
+    line-height: 24px !important;
+    padding: 0px !important;
+    color: #8E8E8E !important;
+    margin-top: 7px !important;
+}
+
+/* Module Section customer-review_section */
+.customer-review_section .thumb-review img {
+    width: 70px;
+    height: auto;
+    border-radius: 9999px;
+    margin-right: 10px;
+}
+
+.customer-review_section .review {
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.customer-review_section .anchor-parent {
+    position: relative;
+}
+
+.customer-review_section .anchor-item-circle {
+    position: absolute !important;
+    height: unset !important;
+    bottom: -20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.customer-review_section .anchor-item-circle .popup_anchor {
+    background-image: unset !important;
+    left: unset !important;
+    width: unset !important;
+    height: unset !important;
+    margin-right: 15px;
+}
+
+.customer-review_section .anchor-item-circle .popup_anchor>div {
+    background-image: unset !important;
+    left: unset !important;
+}
+
+
+/* Footer */
+.footer-info {
+    display: flex;
+    justify-content: space-between;
+    width: 100% !important;
+    left: 0 !important;
+    margin: 0 !important;
+}
+
+.footer-social {
+    margin-top: 70px !important;
+}
+
+.footer-copyright {
+    margin-top: 70px !important;
+    justify-content: center;
+}
+
+.footer-info-item {
+    padding: 1px;
+    left: unset !important;
+    position: unset !important;
+    margin: 0 !important;
+    float: unset !important;
+    width: max-content !important;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.footer-info-item>div.svg {
+    padding: 1px;
+    left: unset !important;
+    position: unset !important;
+    margin: 0 !important;
+    float: unset !important;
+    margin-right: 5px !important;
+}
+
+.footer-info-item img {
+    width: 25px;
+    height: 25px;
+}
+
+
+/* Danh sách bài viết */
+.list-post .item-post .post-title {
+    width: 100% !important;
+    margin-left: 0 !important;
+    left: 0 !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+}
+
+.list-post .item-post .post-desc {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+}
+
+
+
+
+/* Menu */
+.MenuItemContainer:hover {
+    position: relative !important;
+}
+
+.MenuItemContainer:hover .SubMenu.MenuLevel1 {
+    display: block !important;
+    position: absolute !important;
+    top: 40px !important;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.MenuItemContainer:hover .MenuItemLabel {
+    display: flex !important;
+    /* justify-content: center!important; */
+    width: 100% !important;
+    left: 0 !important;
+    padding-left: 8px !important;
+}
+
+#u21500 {
+    width: 209px;
+    margin-right: -10000px;
+    margin-top: 40px;
+}
+
+#menuu1253 {
+    margin-right: 0 !important;
+}
+
+#menu {
+    margin-top: 60px;
+    float: right;
+}
+
+#u17531-4:hover {
+    background: transparent url(https://povarkova.com/sakura/images/button_b.png?crc=4207366137) no-repeat center center;
+}
+
+nav.MenuBar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+    margin-left: 0 !important;
+    left: 0 !important;
+
+
+
+}
+
+@media (min-width: 1201px) {
+    .MenuItemContainer.clearfix.grpelem {
+        width: unset !important;
+        min-height: unset !important;
+        display: unset !important;
+        float: unset !important;
+        left: unset !important;
+        margin-right: 25px !important;
+    }
+
+    .nonblock.nontext.MenuItem.MenuItemWithSubMenu.clearfix.colelem {
+        width: unset !important;
+        left: unset !important;
+    }
+
+    .MenuItemLabel.NoWrap.menu.clearfix.grpelem {
+        width: unset !important;
+        min-height: unset !important;
+        margin-right: unset !important;
+        top: unset !important;
+        left: unset !important;
+        display: unset !important;
+        float: unset !important;
+    }
+}
+
+/* Breadcrumb */
+#breadcrumb #u17523-4 {
+    width: 100%;
+    margin-left: 0;
+    left: 0;
+    min-height: 65px;
+    margin-top: 97px;
+    z-index: 47;
+    position: relative;
+    background-color: transparent;
+    text-align: center;
+}
+
+#breadcrumb #u17532-10 {
+    width: 100%;
+    margin-left: 0;
+    left: 0;
+    margin-top: 23px;
+    z-index: 51;
+    text-align: center;
+    position: relative;
+    background-color: transparent;
+    min-height: 15px;
+}
+
+/* Contact */
+.contact {
+    width: 100% !important;
+    margin-left: 0 !important;
+    left: 0 !important;
+    margin-top: 112px;
+}
+
+.contact #u17528 {
+    left: -30px;
+    z-index: 62;
+    position: relative;
+    background-color: transparent;
+    width: 60px;
+    margin-left: 50%;
+    overflow: hidden;
+}
+
+.contact #u17530-4 {
+    width: 930px;
+    min-height: 36px;
+    left: -465px;
+    margin-top: 11px;
+    z-index: 64;
+    position: relative;
+    background-color: transparent;
+    text-align: center;
+    margin-left: 50%;
+}
+
+#u17531-4 {
+    z-index: 68;
+    opacity: 1;
+    transition-duration: 0.2s;
+    min-height: 70px;
+    left: -125px;
+    margin-left: 50%;
+    margin-top: 30px;
+    position: relative;
+    width: 250px;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+    background-size: contain;
+}
+
+#u17531-4 {
+    z-index: 68;
+    opacity: 1;
+    transition-duration: 0.2s;
+    min-height: 70px;
+    left: -125px;
+    margin-left: 50%;
+    margin-top: 30px;
+    position: relative;
+    width: 250px;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+    background-size: contain;
+    background: transparent url(https://povarkova.com/sakura/images/button_r.png?crc=4017578943) no-repeat center center;
+}
+
+#u17531-4:hover {
+    left: -125px;
+    width: 250px;
+    opacity: 1;
+    min-height: 70px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    margin: 30px 0px 0px 50%;
+    background: transparent url(https://povarkova.com/sakura/images/button_b.png?crc=4207366137) no-repeat center center;
+}
+
+#u17531-4:hover p {
+    line-height: 70px;
+}
+
+#u17531-4 p {
+    line-height: 70px;
+}
+
+.button-1 {
+    color: rgb(255, 255, 255);
+    font-family: 'Candara' !important;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    line-height: 24px;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 0px;
+}
+
+.form-grp:not(#form-contact) .wrapped-input {
+    padding-left: 38px !important;
+    width: 228px !important;
+}
+
+.form-grp:not(#form-contact) .fld-grp:hover .fld-input {
+    background: transparent var(--savepage-url-41) no-repeat center center !important;
+    padding-left: 38px !important;
+    width: 228px !important;
+}
+
+.form-grp:not(#form-contact) .fld-grp:hover .wrapped-input {
+    padding-left: 0 !important;
+    width: 258px !important;
+}
+
+.form-grp .wrapped-input~label>span {
+    display: none;
+}
+
+
+
+/* Trang chủ */
+@media (min-width: 1200px),
+print {
+
+    #u8354,
+    #u16301 {
+        height: 700px;
+        background-image: url(https://povarkova.com/sakura/images/img_15-min-u8354-fr.jpg) !important;
+    }
+
+    #pu8760 {
+        margin-top: 141px;
+        width: 100%;
+    }
+
+    #widgetu7903 {
+        top: -3px;
+        margin-bottom: -3px;
+        height: 236px;
+        margin-right: -10000px;
+        margin-top: 86px;
+        left: -445px;
+    }
+}
+
+
+
+/* Bi viết */
+.w-1000 {
+    width: 100% !important;
+}
+
+.w-1000 #pu18199 {
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.main-content {
+    width: 100% !important;
+    margin-top: 300px;
+}
+
+#content {
+    width: 100%;
+}
+
+.list-post {
+    display: flex;
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 0.5rem;
+    justify-items: center;
+    margin: 0 auto;
+}
+
+.item-post {
+    grid-column: span 6 / span 6;
+}
+
+.item-post:nth-child(2n) {
+    margin-right: 0%;
+}
+
+#u17556 {
+    width: calc(930px / 2);
+    margin-left: 0;
+    left: 0;
+}
+
+#u17550 {
+    width: calc(930px / 2);
+    margin-left: 0;
+    left: 0;
+}
+
+#u17553-4,
+#u17721-4,
+#u17834-4 {
+    width: calc(870px / 2) !important;
+    left: calc(-435px / 2) !important;
+}

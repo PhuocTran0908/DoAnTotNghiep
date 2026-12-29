@@ -1,0 +1,84 @@
+.col-search {
+    bottom: 155px;
+}
+
+.search-popup.popup-visible {
+    top: 0;
+    visibility: visible;
+    opacity: 1;
+}
+
+.search-popup {
+    position: fixed;
+    left: 0px;
+    top: -100%;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    visibility: hidden;
+    opacity: 0;
+    overflow: auto;
+    background: var(--primary-background-popup);
+    transition: all 700ms ease;
+    -moz-transition: all 700ms ease;
+    -webkit-transition: all 700ms ease;
+    -ms-transition: all 700ms ease;
+    -o-transition: all 700ms ease;
+}
+
+.search-popup .close-search {
+    position: absolute;
+    right: 25px;
+    top: 25px;
+    font-size: 22px;
+    color: #ffffff;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.search-popup .close-search svg.svg-close{
+    fill: currentColor;
+    color: var(--white);
+}
+
+.search-popup .search-form {
+    position: relative;
+    padding: 0px 15px 0px;
+    max-width: 1024px;
+    margin: 0 auto;
+    margin-top: 200px;
+}
+
+.search-form__input {width: 100%;font-size: 1.2rem;
+/* border: 1px solid #2d2d2d; *//* background-color: #242424; */padding-left: 1rem;-webkit-border-radius: 4px 0 0 4px;-moz-border-radius: 4px 0 0 4px;-ms-border-radius: 4px 0 0 4px;-o-border-radius: 4px 0 0 4px;border-radius: 4px 0 0 4px;border-right: 0;padding: 10px;border: none;}
+.search-form__input:focus{
+    outline: var(--primary);
+}
+.search-form__submit {
+    min-width: 50px;
+    height: 50px;
+    text-align: center;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -moz-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    -webkit-justify-content: center;
+    -moz-justify-content: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    -moz-align-items: center;
+    align-items: center;
+    color: #ffffff;
+    -webkit-border-radius: 0 4px 4px 0px;
+    -moz-border-radius: 0 4px 4px 0px;
+    -ms-border-radius: 0 4px 4px 0px;
+    -o-border-radius: 0 4px 4px 0px;
+    border-radius: 0 4px 4px 0px;
+    background-color: var(--primary);
+    border: none;
+}

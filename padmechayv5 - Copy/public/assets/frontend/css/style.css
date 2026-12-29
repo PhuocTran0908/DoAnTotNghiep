@@ -1,0 +1,77 @@
+:root{
+	--primary-bold: #732027;
+	--primary-normal: #207447;
+}
+
+.slick-slide {
+    margin: 0 10px;
+}
+
+section > .container, section > .container-fluid{
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+section.main-banner.background-css.position-relative.banner-header{
+    padding: 0 !important;
+}
+
+section.main-banner.background-css.position-relative.banner-header .container {
+    padding: 0;
+}
+
+section.intro-section .container {
+    max-width: unset;
+    position: relative;
+}
+
+section.background-css.mission-section {
+    padding: 0 !important;
+    background-color: var(--primary-bold) !important;
+}
+
+section.background-css.staff-section, .tm-sc-staff.staff-current-theme .tm-staff .details {
+    background-color: var(--primary-bold) !important;
+}
+
+section.background-css.mission-section .container{
+    padding: 0 !important;
+}
+
+/*INTRO EDITOR SECTION*/
+
+.title-video{
+	font-size: 25px;
+}
+
+/*Benefits SECTION*/
+.item-benefits{
+	margin-bottom: 20px;
+}
+
+/*feature SECTION*/
+
+.wrapper section{
+	overflow: unset;
+}
+
+.feature-current-item .feature-icon{
+	/*margin-top: 0;*/
+}
+
+/*Related*/
+
+.item-related{
+    margin-bottom: 20px;
+}
+
+.post a.link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*Fb comments*/
+.fb_iframe_widget_fluid_desktop iframe {
+    width: 100% !important;
+}
